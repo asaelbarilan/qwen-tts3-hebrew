@@ -1,0 +1,34 @@
+# Virtual env
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Downloaded models (large, fetch via hf download)
+Qwen3-TTS-Tokenizer-12Hz/
+Qwen3-TTS-12Hz-0.6B-Base/
+Qwen3-TTS-12Hz-1.7B-Base/
+
+# Training outputs
+output*/
+checkpoint*/
+*.safetensors
+
+# Data (don't commit datasets)
+*.jsonl
+*.wav
+*.mp3
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
